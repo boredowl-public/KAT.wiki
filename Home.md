@@ -2,6 +2,8 @@
 
 KAT is the **K4 Application Connector**: the desktop environment for developing, operating and observing systems built around EDDIE hardware and the K4 language.
 
+> **Language documentation:** Use the [K4 Wiki](https://github.com/boredowl-public/K4/wiki) for the language reference, and read the [K4 Book](https://k4book.online/) for guided instruction.
+
 KAT brings several activities into one project-aware workspace:
 
 - detect and connect to EDDIE Hubs and Probes;
@@ -44,7 +46,7 @@ KAT does not replace K4 or the EDDIE hardware. It is the host-side environment t
 ## Related documentation
 
 - [K4 Book](https://k4book.online/) — progressive instruction in K4, signalling, J4, dashboards and applications.
-- [K4 repository and Wiki](https://github.com/boredowl-public/K4) — language, firmware and hardware-facing reference material.
+- [K4 Wiki](https://github.com/boredowl-public/K4/wiki) — language, firmware and hardware-facing reference material.
 - [KAT repository](https://github.com/boredowl-public/KAT) — releases, source, issues and this Wiki.
 
 > This Wiki explains KAT as an application. The K4 Book teaches the languages and develops the ideas in a tutorial sequence.
