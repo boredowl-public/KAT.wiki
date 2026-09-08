@@ -14,6 +14,7 @@
 - manual or automatic opening;
 - K4net enumeration;
 - terminals for logical endpoints;
+- device sign-on notifications, including fault-reboot information;
 - signal monitoring and filtering.
 
 ## Host-side development
@@ -26,7 +27,9 @@
 
 ## Project and source management
 
-- named system projects;
+- named system projects whose elements display their logical-unit numbers;
+- disabling, re-enabling and deleting project elements;
+- optional display of disabled elements in a greyed-out state;
 - component-specific source Records;
 - code fragments with documentation;
 - local, private and public libraries;
